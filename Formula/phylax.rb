@@ -1,7 +1,7 @@
 class Phylax < Formula
   desc "Credible Layer CLI"
   homepage "https://github.com/phylaxsystems/pcl"
-  version "2.0.0"
+  version "2.0.1"
 
   on_macos do
     depends_on arch: :arm64
